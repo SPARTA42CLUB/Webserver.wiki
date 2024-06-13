@@ -150,7 +150,7 @@ Connection: close
 하지만, 이를 개선한 HTTP 1.1의 최신 RFC는 RFC 7230 ~ 7235로 6개로 나뉘어서 개정됐습니다.
 따라서 RFC 7230 ~ 7235를 레퍼런스로 기준으로 진행하겠습니다. 
 
-## RFC 번역본 링크
+## RFC7230 번역본
 * [RFC 7230 - HTTP/1.1 : Message Syntax and Routing 번역](https://roka88.dev/105)
 * [RFC 7231 - HTTP/1.1 : Semantics and Content 번역](https://roka88.dev/106)
 * [RFC 7232 - HTTP/1.1 : Conditional Requests 번역](https://roka88.dev/107)
