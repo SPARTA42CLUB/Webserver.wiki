@@ -1,13 +1,16 @@
 ## Coding Convention
 김포프의 [C++ 코딩 표준](https://docs.popekim.com/ko/coding-standards/cpp)을 준수합니다.
+
+**단, 모든 함수는 CamelCase로 작성합니다.**
+
 root 디렉토리의 `.clang-format`에 정의되어 있으므로 clang-format을 다운받아도 좋습니다.
 
 ### 주요 참고 사항
 - 클래스와 구조체의 이름은 `Pascal` 표기법을 따른다.
 - 지역 변수, 함수의 매개 변수 이름은 `camel` 표기법을 따른다.
 - 메서드의 이름은 동사-목적어 쌍으로 표기한다.
-    - `public` 메서드의 이름은 파스칼 표기법을 따른다.
-    - 그 외 다른 메서드의 이름은 카멜 표기법을 따른다.
+- 추상 클래스의 이름은 `A`로 시작한다. 
+  - `AMateria`
 
 ## GitFlow Convention
 
