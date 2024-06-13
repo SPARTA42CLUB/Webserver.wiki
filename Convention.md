@@ -35,7 +35,7 @@ GitHub Flow는 지속적인 배포와 피드백을 중심으로 하는 개발 �
 
 ## Git Message Convention
 - `.gitmessage` 템플릿 양식에 맞춰 씁니다.
-- `git config --global commit.template .gitmessage`로 기본 템플릿 양식으로 지정할 수 있습니다.
+- `git config --local commit.template .gitmessage`로 기본 템플릿 양식으로 지정할 수 있습니다.
 ```
 # 예시
 # type: Subject
