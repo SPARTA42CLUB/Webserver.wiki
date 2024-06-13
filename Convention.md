@@ -1,7 +1,7 @@
 ## Coding Convention
 김포프의 [C++ 코딩 표준](https://docs.popekim.com/ko/coding-standards/cpp)을 준수합니다.
 
-**단, 모든 함수는 CamelCase로 작성합니다.**
+**단, 모든 함수와 구조체 멤버 변수는 CamelCase로 작성합니다.**
 
 root 디렉토리의 `.clang-format`에 정의되어 있으므로 clang-format을 다운받아도 좋습니다.
 
