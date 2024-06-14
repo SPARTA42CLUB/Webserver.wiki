@@ -1,16 +1,18 @@
-# RFC
+## RFC
 [RFC (Request for Comments)](https://en.wikipedia.org/wiki/Request_for_Comments)란 인터넷 기술 표준 기관인 [IETF (Internet Engineering Task Force)](https://en.wikipedia.org/wiki/Internet_Engineering_Task_Force)에서 발행하는 문서의 종류다.
 
-많은 RFC 문서들은 정보 제공용이거나 실험용이며 표준이 아니다.
-하지만 IETF는 RFC로 게시된 문서 일부를 인터넷 표준으로 채택한다.
-
+많은 RFC 문서들은 정보 제공용이거나 실험용이며 표준이 아니다. 
+하지만 IETF는 RFC로 게시된 문서 일부를 인터넷 표준으로 채택한다.\
 webserv 과제는 HTTP/1.1를 준수해야 하므로 2022년에 개정된 HTTP/1.1 표준 문서인 [RFC 9112](https://www.rfc-editor.org/rfc/rfc9112)를 참고하였다.
+
+### [Requirements Notation](https://www.rfc-editor.org/rfc/rfc9110.html#name-requirements-notation)
+[RFC 2119](https://www.rfc-editor.org/rfc/rfc2119.txt)서 RFC 문서의 항목의 필수 정도가 어떤 의미인지 기록되어 있다.
 
 ## HTTP
 [HTTP(HyperText Transfer Protocol)](https://en.wikipedia.org/wiki/HTTP)는 [WWW(World Wide Web)](https://en.wikipedia.org/wiki/World_Wide_Web)에서 정보를 주고받기 위한 프로토콜이다.
 
 여기서 말하는 [HyperText](https://en.wikipedia.org/wiki/Hypertext)란 다른 텍스트에 대한 참조가 있는 텍스트를 말한다.
-html 문서의 <a href="..."></a> 태그가 이에 해당한다.
+html 문서의 `<a href="..."></a>` 태그가 이에 해당한다.
 
 client-server 모델에서 request-response 프로토콜로 동작한다.\
 client는 `HTTP Request`를 server에 보내고, server는 `HTTP Response`를 client에 보낸다.
