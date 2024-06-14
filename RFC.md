@@ -80,15 +80,16 @@ HTTP/1.1 200 OK
 - `Status`: 200
 - `Reason-Phrase`: OK
 
-| Status Code | Reason-Phrase | Description |
-|:-----------:|:-------------:|:-----------:|
-| 200 | OK | 요청이 성공했고, 정보가 응답으로 보내졌다. |
-| 301 | Moved Permanently | 요청한 리소스가 새로운 URL로 옮겨졌다. 새로운 URL은 응답의 Location 헤더에 있다. |
-| 400 | Bad Request | 서버가 요청을 이해할 수 없다. |
-| 404 | Not Found | 요청한 리소스가 서버에 없다. |
-| 505 | HTTP Version Not Supported | 서버가 요청한 HTTP 버전을 지원하지 않는다. |
+**Status Code**
+| Status Code Classes | Description |
+| ------------------- | ----------- |
+| 1xx: informational response | client의 `request message`를 받았으며, 작업을 진행중에 있다. |
+| 2xx: successful | `request message`을 성공적으로 수신, 이해 후 수락되었다. |
+| 3xx: redirection | client는 요청을 완료하기 위해서 추가 동작을 취해야 한다. |
+| 4xx: client error | `request message`에 잘못된 구문이 포함되었거나 이행할 수 없다. |
+| 5xx: server error | `request message`는 유효한데 서버가 처리를 실패했다. |
 
-다른 Status들은 [여기서](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes) 볼 수 있다.
+다른 모든 `Status Code`들은 [여기서](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes) 볼 수 있다.
 
 #### Header Fields
 ```http
